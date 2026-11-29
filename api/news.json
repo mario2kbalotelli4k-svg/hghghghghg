@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-11-28T05:33:05.178916Z",
+  "updated_at": "2026-11-29T04:40:20.043148Z",
   "articles": [
+    {
+      "source": "bbc.co.uk",
+      "title": "Christmas market 'absolutely vital' for businesses",
+      "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb0c/live/009afbc0-e9b7-11f1-8d2a-f5d2aabc11cb.jpg"
+    },
+    {
+      "source": "bbc.co.uk",
+      "title": "Poundland closure 'big loss' for former mining town",
+      "url": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/884f/live/b15fcae0-ea7e-11f1-ad70-ab41382bb405.jpg"
+    },
     {
       "source": "bbc.co.uk",
       "title": "When will Poundland shops close? Five key questions answered",
       "url": "https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b760/live/084c3aa0-e9b2-11f1-859a-37130cd3a1d7.jpg"
-    },
-    {
-      "source": "bbc.co.uk",
-      "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
-      "url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ab/live/16b33890-ea30-11f1-b33b-b39c81e690e4.jpg"
-    },
-    {
-      "source": "bbc.co.uk",
-      "title": "What's gone wrong at Poundland?",
-      "url": "https://www.bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44d4/live/d044d390-e990-11f1-99b6-a35a62fa4264.jpg"
     }
   ]
 }
