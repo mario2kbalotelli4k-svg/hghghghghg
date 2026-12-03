@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-02T19:13:43.833840Z",
+  "updated_at": "2026-12-03T22:52:41.151582Z",
   "articles": [
-    {
-      "source": "bbc.co.uk",
-      "title": "Christmas toy exchange cancelled over venue woes",
-      "url": "https://www.bbc.co.uk/news/articles/cq99e7rypz3no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03bd/live/75bfc410-d3b1-11f1-8d02-39b68eca6add.jpg"
-    },
     {
       "source": "bbc.co.uk",
       "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
@@ -15,9 +9,15 @@
     },
     {
       "source": "bbc.co.uk",
-      "title": "How community supermarkets are a vital 'stop gap'",
-      "url": "https://www.bbc.co.uk/news/articles/cqwy4vlzp7jgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4377/live/e3154340-ed89-11f1-99b6-a35a62fa4264.jpg"
+      "title": "Christmas market 'absolutely vital' for businesses",
+      "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb0c/live/009afbc0-e9b7-11f1-8d2a-f5d2aabc11cb.jpg"
+    },
+    {
+      "source": "bbc.co.uk",
+      "title": "Why tiny cars are taking off across Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2edb/live/5d054030-ddcf-11f1-b441-2b33b063138f.jpg"
     }
   ]
 }
