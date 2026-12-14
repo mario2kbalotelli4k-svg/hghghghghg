@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-13T10:51:35.143999Z",
+  "updated_at": "2026-12-14T11:36:45.328724Z",
   "articles": [
-    {
-      "source": "bbc.co.uk",
-      "title": "US inflation steady at 3.7% - here's what is happening with prices",
-      "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd50/live/e1cf6860-c7cf-11f1-9e10-4dcbd31d4273.jpg"
-    },
     {
       "source": "bbc.co.uk",
       "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
@@ -15,9 +9,15 @@
     },
     {
       "source": "bbc.co.uk",
-      "title": "What Jensen Huang's $1 Nvidia salary actually means",
-      "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a28/live/ad027980-f469-11f1-8195-9b194497d3ab.jpg"
+      "title": "Why tiny cars are taking off across Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2edb/live/5d054030-ddcf-11f1-b441-2b33b063138f.jpg"
+    },
+    {
+      "source": "bbc.co.uk",
+      "title": "Europe's car makers are in crisis. Will the threat of war rescue them?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vgyq598k9po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9282/live/a5ccbcd0-b660-11f1-b1d1-571ed4d7ff2c.jpg"
     }
   ]
 }
