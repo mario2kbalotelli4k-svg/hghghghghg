@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-16T10:36:44.298052Z",
+  "updated_at": "2026-12-17T03:56:04.685009Z",
   "articles": [
+    {
+      "source": "bbc.co.uk",
+      "title": "Is Christmas more expensive this year?",
+      "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/082c/live/177a2b40-f948-11f1-a177-cdd300155b36.jpg"
+    },
     {
       "source": "bbc.co.uk",
       "title": "First major redesign of euro banknotes revealed",
@@ -9,15 +15,9 @@
     },
     {
       "source": "bbc.co.uk",
-      "title": "UK inflation rate remains at 3.6%",
-      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg"
-    },
-    {
-      "source": "bbc.co.uk",
-      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2835/live/d29c48c0-f891-11f1-a177-cdd300155b36.png"
+      "title": "Why cyber hacking is helping revive technology many thought obsolete",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5324/live/f7c53600-f951-11f1-b36e-f5b06db2f034.png"
     }
   ]
 }
