@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-22T04:53:31.071927Z",
+  "updated_at": "2026-12-23T04:03:09.575395Z",
   "articles": [
     {
       "source": "bbc.co.uk",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg"
+      "title": "Why TV prices are beating inflation",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "source": "bbc.co.uk",
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg"
     },
     {
       "source": "bbc.co.uk",
       "title": "US passes bill to ban prediction market bets on death and war",
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg"
-    },
-    {
-      "source": "bbc.co.uk",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
     }
   ]
 }
