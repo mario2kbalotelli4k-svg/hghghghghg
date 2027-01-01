@@ -1,9 +1,15 @@
 {
-  "updated_at": "2026-12-31T04:22:53.237473Z",
+  "updated_at": "2027-01-01T04:40:48.582300Z",
   "articles": [
     {
       "source": "bbc.co.uk",
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
+    },
+    {
+      "source": "bbc.co.uk",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
     },
@@ -12,12 +18,6 @@
       "title": "Discount retailer Poundstretcher on brink of administration",
       "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg"
-    },
-    {
-      "source": "bbc.co.uk",
-      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg"
     }
   ]
 }
